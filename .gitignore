@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+dist/
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Minecraft
+run/
+out/

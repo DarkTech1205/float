@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "floatmod",
+  "version": "1.0.0",
+  "name": "Float Mod",
+  "description": "Converts all doubles and longs to floats in Minecraft",
+  "authors": [
+    "DarkTech1205"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.darktech.floatmod.FloatMod"
+    ],
+    "client": [
+      "com.darktech.floatmod.FloatModClient"
+    ]
+  },
+  "mixins": [
+    "floatmod.mixins.json"
+  ],
+  "accessWidener": "floatmod.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.14.24",
+    "fabric-api": "*",
+    "minecraft": "1.21",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,3 @@
+accessWidener v2 named
+# This file allows the mod to access private/protected fields and methods
+# Add accesswidener entries here as needed for float transformation
